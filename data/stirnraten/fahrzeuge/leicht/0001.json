@@ -2,5 +2,10 @@
   {"term_id": "beotix", "term": "Polizeiauto"},
   {"term_id": "pgdqab", "term": "Krankenwagen"},
   {"term_id": "ooycmj", "term": "Lastwagen"},
-  {"term_id": "lll135", "term": "Zug"}
+  {"term_id": "lll135", "term": "Zug"},
+  {"term_id": "5x3ilw", "term": "Taxi"},
+  {"term_id": "onef8c", "term": "Schulbus"},
+  {"term_id": "qm8aq4", "term": "Feuerwehrauto"},
+  {"term_id": "p6yr3w", "term": "Traktor"},
+  {"term_id": "uqx1zt", "term": "Hubschrauber"}
 ]

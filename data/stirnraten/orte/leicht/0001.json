@@ -8,5 +8,11 @@
   {"term_id": "o3raci", "term": "Küche"},
   {"term_id": "cf5l3t", "term": "Schlafzimmer"},
   {"term_id": "ww4h1r", "term": "Hundehütte"},
-  {"term_id": "63su8s", "term": "Eisdiele"}
+  {"term_id": "63su8s", "term": "Eisdiele"},
+  {"term_id": "31gsfu", "term": "Klassenzimmer"},
+  {"term_id": "i8rdq6", "term": "Schulhof"},
+  {"term_id": "wswff2", "term": "Fußballplatz"},
+  {"term_id": "yxcc31", "term": "Badezimmer"},
+  {"term_id": "b4p2mr", "term": "Spielplatz"},
+  {"term_id": "danral", "term": "Krankenhaus"}
 ]
